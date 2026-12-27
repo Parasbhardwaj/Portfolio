@@ -1,6 +1,6 @@
 # Paras Bhardwaj — Portfolio
 
-A responsive portfolio built with React and Vite. It showcases experience, selected projects, skills, and downloadable resumes.
+A responsive portfolio built with React and Vite. It showcases experience, selected projects, skills, and a downloadable full stack resume.
 
 ## Development
 

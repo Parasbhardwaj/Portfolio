@@ -1,4 +1,3 @@
-import frontendResume from '../../assets/Paras_Resume_Frontend.pdf'
 import fullstackResume from '../../assets/Paras_Resume_Fullstack.pdf'
 import Arrow from './Arrow.jsx'
 
@@ -16,8 +15,7 @@ export default function About() {
             <p className="lead">I&apos;m a software developer who cares as much about the experience as the engineering behind it.</p>
             <p>With 5+ years of experience, I work across frontend and backend to build scalable applications. From accessible React interfaces to APIs and cloud services, I enjoy turning complex problems into useful, intuitive products.</p>
             <div className="resume-links">
-              <a className="text-link" href={frontendResume} download>Frontend resume <Arrow diagonal /></a>
-              <a className="text-link" href={fullstackResume} download>Full stack resume <Arrow diagonal /></a>
+              <a className="text-link" href={fullstackResume} download>Download resume <Arrow diagonal /></a>
             </div>
           </div>
         </div>

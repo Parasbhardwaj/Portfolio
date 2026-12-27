@@ -22,7 +22,7 @@ export default function Experience() {
             <p className="company">Infosys <span> / </span> Chandigarh, India</p>
             <p>Building reusable interfaces, reliable APIs, and accessible experiences for complex applications.</p>
             <ul>
-              <li>Raised test coverage from 20% to 90% with Vitest and React Testing Library.</li>
+              <li>Used AI tools such as Claude and GitHub Copilot to support development and problem-solving.</li>
               <li>Built performant React and Angular interfaces with accessible, reusable components.</li>
               <li>Worked with Node.js, databases, and AWS to support full-stack delivery.</li>
             </ul>
