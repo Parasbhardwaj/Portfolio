@@ -1,10 +1,8 @@
 # See http://help.github.com/ignore-files/ for more about ignoring files.
 
 # Compiled output
-# /dist
+/dist
 /tmp
-/out-tsc
-/bazel-out
 
 # Node
 /node_modules
@@ -30,12 +28,9 @@ yarn-error.log
 
 # Miscellaneous
 /.angular/cache
-.sass-cache/
 /connect.lock
 /coverage
 /libpeerconnection.log
-testem.log
-/typings
 
 # System files
 .DS_Store
