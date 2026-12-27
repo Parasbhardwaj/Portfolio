@@ -15,6 +15,8 @@ Open the local URL printed by Vite. Run `npm run build` to create the production
 
 ## Deployment
 
-The build uses relative asset paths, so the contents of `dist` can be deployed to the root of a static host or a repository subdirectory such as GitHub Pages. Configure your hosting provider to publish the `dist` output.
+The GitHub Actions workflow builds and deploys the `react` branch to [GitHub Pages](https://parasbhardwaj.github.io/Portfolio/). In the repository's **Settings → Pages**, set the source to **GitHub Actions**. Each push to `react` triggers a deployment.
+
+The build uses relative asset paths, so `dist` can also be deployed to other static hosts or repository subdirectories.
 
 The page is composed of React components in `src/portfolio/components`, with shared styles in `src/portfolio/styles.css`.
